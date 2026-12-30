@@ -71,35 +71,14 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
   align-items: center;
   color: var(--text);
   text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: -.02em;
+  transition: color .2s ease;
 }
 .logo:hover {
+  color: var(--accent);
   text-decoration: none;
-}
-.logo-mark {
-  display: block;
-  width: 36px;
-  height: 36px;
-  transition: transform .2s ease;
-}
-.logo-mark .logo-bg {
-  fill: var(--surface);
-  stroke: var(--border);
-  stroke-width: 1.5;
-  transition: fill .25s, stroke .25s;
-}
-.logo-mark .logo-glyph {
-  fill: var(--text);
-  transition: fill .25s;
-}
-.logo-mark .logo-dot {
-  fill: var(--accent);
-  transition: fill .25s;
-}
-.logo:hover .logo-mark {
-  transform: translateY(-2px);
-}
-.logo:hover .logo-mark .logo-bg {
-  stroke: var(--accent);
 }
 nav { margin-left: auto; }
 nav ul { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; flex-wrap: wrap; }
